@@ -1,0 +1,33 @@
+设备: cuda
+训练集 (480, 3, 96, 96)，验证集 (60, 3, 96, 96)
+验证集里叶片像素占比: 10.4%
+  [with skip] epoch  1/14: train 0.4510 val 0.3172 IoU 0.870
+  [with skip] epoch  2/14: train 0.2761 val 0.2179 IoU 0.925
+  [with skip] epoch  3/14: train 0.1742 val 0.1333 IoU 0.910
+  [with skip] epoch  4/14: train 0.1098 val 0.0972 IoU 0.918
+  [with skip] epoch  5/14: train 0.0745 val 0.0708 IoU 0.920
+  [with skip] epoch  6/14: train 0.0544 val 0.0444 IoU 0.968
+  [with skip] epoch  7/14: train 0.0432 val 0.0340 IoU 0.970
+  [with skip] epoch  8/14: train 0.0313 val 0.0282 IoU 0.976
+  [with skip] epoch  9/14: train 0.0237 val 0.0193 IoU 0.979
+  [with skip] epoch 10/14: train 0.0192 val 0.0176 IoU 0.985
+  [with skip] epoch 11/14: train 0.0190 val 0.0188 IoU 0.959
+  [with skip] epoch 12/14: train 0.0167 val 0.0134 IoU 0.980
+  [with skip] epoch 13/14: train 0.0127 val 0.0189 IoU 0.961
+  [with skip] epoch 14/14: train 0.0112 val 0.0098 IoU 0.985
+  [no skip] epoch  1/14: train 0.3861 val 0.2870 IoU 0.839
+  [no skip] epoch  2/14: train 0.2414 val 0.1998 IoU 0.865
+  [no skip] epoch  3/14: train 0.1616 val 0.2051 IoU 0.693
+  [no skip] epoch  4/14: train 0.1155 val 0.0958 IoU 0.896
+  [no skip] epoch  5/14: train 0.0835 val 0.0846 IoU 0.830
+  [no skip] epoch  6/14: train 0.0629 val 0.0601 IoU 0.893
+  [no skip] epoch  7/14: train 0.0487 val 0.0471 IoU 0.917
+  [no skip] epoch  8/14: train 0.0399 val 0.0384 IoU 0.927
+  [no skip] epoch  9/14: train 0.0330 val 0.0360 IoU 0.921
+  [no skip] epoch 10/14: train 0.0280 val 0.0297 IoU 0.937
+  [no skip] epoch 11/14: train 0.0237 val 0.0253 IoU 0.948
+  [no skip] epoch 12/14: train 0.0222 val 0.0271 IoU 0.931
+  [no skip] epoch 13/14: train 0.0198 val 0.0253 IoU 0.933
+  [no skip] epoch 14/14: train 0.0175 val 0.0230 IoU 0.938
+最终 IoU：with skip 0.985 / no skip 0.938
+已保存 curve.png / pred_grid.png / train_log.txt

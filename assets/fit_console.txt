@@ -1,0 +1,8 @@
+实验一：不同训练步数
+实验二：不同学习率
+  lr=0.5 -> 最终 MSE 0.0258
+  lr=0.01 -> 最终 MSE 0.0006
+  lr=0.0001 -> 最终 MSE 0.1404
+实验三：20 个点的过拟合
+  训练集 MSE 0.00045，新数据 MSE 0.13497，差距 297.9 倍
+已保存 fit_epochs.png / fit_lr.png / fit_generalization.png / fit_log.md

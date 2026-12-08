@@ -1,0 +1,15 @@
+使用设备: cuda NVIDIA GeForce RTX 5060 Laptop GPU
+参数量: 101,770
+  epoch 1  batch 300/938  loss 0.3300
+  epoch 1  batch 600/938  loss 0.1224
+  epoch 1  batch 900/938  loss 0.0848
+epoch 1: 训练 loss 0.2562, 测试准确率 96.19%, 用时 8.2s
+  epoch 2  batch 300/938  loss 0.0321
+  epoch 2  batch 600/938  loss 0.0472
+  epoch 2  batch 900/938  loss 0.1366
+epoch 2: 训练 loss 0.1150, 测试准确率 97.12%, 用时 9.1s
+  epoch 3  batch 300/938  loss 0.0525
+  epoch 3  batch 600/938  loss 0.0386
+  epoch 3  batch 900/938  loss 0.0339
+epoch 3: 训练 loss 0.0792, 测试准确率 97.37%, 用时 9.2s
+模型已保存到 mnist_model.pth，最高测试准确率 97.37%

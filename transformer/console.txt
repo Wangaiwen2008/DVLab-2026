@@ -1,0 +1,28 @@
+设备: cuda
+语料长度: 689 字，不同字符数: 283
+因果掩码检查: 通过（改最后一个字不影响前面的输出）
+  [with_pos] step   1/400  loss 5.7865  ppl 325.86
+  [with_pos] step  50/400  loss 1.0300  ppl 2.80
+  [with_pos] step 100/400  loss 0.1655  ppl 1.18
+  [with_pos] step 150/400  loss 0.0857  ppl 1.09
+  [with_pos] step 200/400  loss 0.0913  ppl 1.10
+  [with_pos] step 250/400  loss 0.0756  ppl 1.08
+  [with_pos] step 300/400  loss 0.0599  ppl 1.06
+  [with_pos] step 350/400  loss 0.0539  ppl 1.06
+  [with_pos] step 400/400  loss 0.0539  ppl 1.06
+  [with_pos] 训练完成，用时 2.5s，参数量 136320
+  [no_pos] step   1/400  loss 5.7315  ppl 308.42
+  [no_pos] step  50/400  loss 0.7959  ppl 2.22
+  [no_pos] step 100/400  loss 0.1821  ppl 1.20
+  [no_pos] step 150/400  loss 0.0984  ppl 1.10
+  [no_pos] step 200/400  loss 0.0823  ppl 1.09
+  [no_pos] step 250/400  loss 0.0630  ppl 1.06
+  [no_pos] step 300/400  loss 0.0684  ppl 1.07
+  [no_pos] step 350/400  loss 0.0478  ppl 1.05
+  [no_pos] step 400/400  loss 0.0634  ppl 1.07
+  [no_pos] 训练完成，用时 2.3s，参数量 136320
+打乱前缀后输出变化量：有位置编码 0.435，无位置编码 0.322
+升序判断实验（无掩码编码器 + 平均池化）
+  [升序判断] 位置编码=True: 最终准确率 99.0%
+  [升序判断] 位置编码=False: 最终准确率 47.4%
+已保存 train_log.txt / loss_curve.png / attention.png

@@ -1,0 +1,5 @@
+使用设备: cuda (NVIDIA GeForce RTX 5060 Laptop GPU)
+epoch 1: 训练 loss 0.1593, 测试准确率 98.28%, 用时 9.2s
+epoch 2: 训练 loss 0.0489, 测试准确率 98.81%, 用时 10.0s
+epoch 3: 训练 loss 0.0336, 测试准确率 98.83%, 用时 10.0s
+模型已保存到 mnist_cnn.pth，最高测试准确率 98.83%

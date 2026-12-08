@@ -1,1 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# 数据与模型权重（体积大，不进仓库）
 data/
+*.pth
+*.pt
+
+# 编辑器
+.idea/
+.vscode/
+
+# 测试临时产物
+_okti_test/
+
+# 系统
+.DS_Store
+Thumbs.db
